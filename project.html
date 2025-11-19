@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediAssist | Premium Rural Healthcare</title>
+    <!-- Load Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for Inter - ideal for clean readability */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-grey background */
+            color: #333;
+        }
+
+        /* Custom scrollbar for a premium feel (optional, browser dependent) */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #60a5fa; /* Blue scroll thumb */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b82f6;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navbar (Sticky for premium feel) --><nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Concept for a subtle logo --><svg class="h-8 w-8 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+                <span class="text-2xl font-extrabold text-teal-800">MediAssist</span>
+            </a>
+            <div class="hidden md:block">
+                <a href="#doctors" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-md text-base font-medium transition duration-300">Our Doctors</a>
+                <a href="#services" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-md text-base font-medium transition duration-300">Services</a>
+                <a href="#contact" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-md text-base font-medium transition duration-300">Contact Us</a>
+            </div>
+            <!-- Mobile Menu Button (Conceptual, requires JS for actual functionality) --><div class="md:hidden">
+                <button class="text-gray-500 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-teal-500">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Background Image --><section class="relative bg-teal-800 text-white py-20 md:py-32 overflow-hidden">
+        <!-- Background Image Overlay --><div class="absolute inset-0 bg-cover bg-center opacity-70" style="background-image: url('https://source.unsplash.com/1600x900/?rural-clinic,healthcare,telangana');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-teal-900 to-blue-700 opacity-80"></div>
+        
+        <div class="relative max-w-4xl mx-auto px-4 text-center z-10">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4 animate-fade-in-up">
+                MediAssist: Compassionate Care in Rural Telangana
+            </h1>
+            <p class="text-lg sm:text-xl md:text-2xl font-light mb-8 animate-fade-in-up delay-150">
+                Bringing essential healthcare closer to your home.
+            </p>
+            <a href="#doctors" class="inline-block bg-white text-teal-700 hover:bg-teal-100 px-8 py-3 rounded-full text-lg font-semibold shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1 animate-scale-in">
+                Find Your Doctor
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Overview Section with Icons --><section id="services" class="bg-blue-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-teal-800 mb-12">Our Commitment to Your Health</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Feature 1 --><div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2zM12 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2-1.343-2-3-2zM12 4c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2-1.343-2-3-2z" />
+                    </svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Accessible Care</h3>
+                    <p class="text-gray-600">Bringing quality medical services directly to your village, reducing travel burdens.</p>
+                </div>
+                <!-- Service Feature 2 --><div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.928 12c0 3.072 1.838 5.797 4.542 7.025C9.57 20.732 12 21 12 21s2.43-.268 4.53-1.275c2.704-1.228 4.542-3.953 4.542-7.025a12.001 12.001 0 00-1.07-5.056z" />
+                    </svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Trusted Professionals</h3>
+                    <p class="text-gray-600">Our doctors are experienced and dedicated to providing the best possible care.</p>
+                </div>
+                <!-- Service Feature 3 --><div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Clear Timings</h3>
+                    <p class="text-gray-600">Easily find doctor availability and plan your visits with our simple schedule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section --><section id="doctors" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-teal-800 text-center mb-12">Meet Our Dedicated Doctors</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Doctor Card 1: Dr. Aadi S. --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?indian-doctor-male" alt="Dr. Aadi S.">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Dr. Aadi S.</h3>
+                        <p class="text-teal-600 font-semibold mb-4">General Physician</p>
+                        <p class="text-gray-700 text-sm mb-4">Dr. Aadi is dedicated to providing comprehensive primary care for all ages, focusing on preventative health and common ailments.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> Mon, Wed, Fri
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">9:00 AM - 1:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2: Dr. Priya K. --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?indian-doctor-female,pediatrician" alt="Dr. Priya K.">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Dr. Priya K.</h3>
+                        <p class="text-teal-600 font-semibold mb-4">Pediatrician (Child Care)</p>
+                        <p class="text-gray-700 text-sm mb-4">With a gentle approach, Dr. Priya specializes in child health, vaccinations, and developmental milestones.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> Tue, Thu, Sat
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">2:00 PM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor Card 3: Dr. Suresh M. --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?indian-man-doctor,cardiology" alt="Dr. Suresh M.">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Dr. Suresh M.</h3>
+                        <p class="text-teal-600 font-semibold mb-4">Cardiology Clinic</p>
+                        <p class="text-gray-700 text-sm mb-4">Dr. Suresh focuses on heart health, hypertension management, and providing crucial cardiology support.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> Every Wednesday
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">10:00 AM - 12:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Service Card 4: Basic Wound Care/First Aid --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?first-aid,nurse,medical" alt="Nurse Latha">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Nurse Latha</h3>
+                        <p class="text-teal-600 font-semibold mb-4">Wound Care & First Aid</p>
+                        <p class="text-gray-700 text-sm mb-4">Nurse Latha provides expert care for minor injuries, wound dressing, and essential first aid.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> Mon to Sat
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Service Card 5: Women's Health Clinic --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?womens-health,clinic,checkup" alt="Women's Health Clinic">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Women's Health Clinic</h3>
+                        <p class="text-teal-600 font-semibold mb-4">Dr. Priya K. (Adjunct)</p>
+                        <p class="text-gray-700 text-sm mb-4">Dedicated sessions for prenatal advice, general women's health screenings, and well-being discussions.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> Every Friday
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">4:00 PM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Service Card 6: Eye & Vision Check --><div class="bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img class="w-full h-56 object-cover" src="https://source.unsplash.com/400x300/?eye-checkup,optometrist" alt="Eye and Vision Check">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Eye & Vision Check</h3>
+                        <p class="text-teal-600 font-semibold mb-4">Visiting Optometrist</p>
+                        <p class="text-gray-700 text-sm mb-4">Regular eye examinations, prescription checks, and advice for maintaining good vision health.</p>
+                        <div class="border-t border-gray-200 pt-4">
+                            <p class="flex items-center text-gray-700 text-md">
+                                <svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                                <span class="font-medium">Availability:</span> First Sat of Month
+                            </p>
+                            <p class="text-md text-gray-600 pl-7">9:00 AM - 12:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / About Us Section --><section class="bg-teal-700 text-white py-16 md:py-20">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold mb-6">Your Well-being, Our Sole Purpose.</h2>
+            <p class="text-lg mb-8 opacity-90">
+                At MediAssist, we are dedicated to fostering healthier communities across rural Telangana. Our network of clinics provides accessible, compassionate, and high-quality medical care, ensuring every family has the support they need.
+            </p>
+            <a href="#contact" class="inline-block bg-white text-teal-700 hover:bg-teal-100 px-8 py-3 rounded-full text-lg font-semibold shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1">
+                Reach Out To Us
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer Section --><footer id="contact" class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            
+            <!-- Logo/Brand Info --><div>
+                <a href="#" class="flex items-center justify-center md:justify-start space-x-2 mb-4">
+                    <svg class="h-8 w-8 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                    <span class="text-2xl font-extrabold text-white">MediAssist</span>
+                </a>
+                <p class="text-sm">Bringing healthcare to every doorstep in Telangana.</p>
+            </div>
+
+            <!-- Contact Information --><div>
+                <h4 class="text-lg font-semibold text-teal-400 mb-4">Contact Us</h4>
+                <p class="mb-2">
+                    <svg class="w-5 h-5 inline-block mr-2 text-teal-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    +91 98765 43210
+                </p>
+                <p class="mb-2">
+                    <svg class="w-5 h-5 inline-block mr-2 text-teal-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                    info@mediassist.org (conceptual)
+                </p>
+                <p>
+                    <svg class="w-5 h-5 inline-block mr-2 text-teal-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                    Rural Clinics, Telangana, India
+                </p>
+            </div>
+
+            <!-- Quick Links (Conceptual) --><div>
+                <h4 class="text-lg font-semibold text-teal-400 mb-4">Quick Links</h4>
+                <ul>
+                    <li class="mb-2"><a href="#" class="hover:text-white transition duration-200">About Us</a></li>
+                    <li class="mb-2"><a href="#services" class="hover:text-white transition duration-200">Our Services</a></li>
+                    <li class="mb-2"><a href="#doctors" class="hover:text-white transition duration-200">Find a Doctor</a></li>
+                    <li class="mb-2"><a href="#" class="hover:text-white transition duration-200">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500 mt-8 border-t border-gray-700 pt-8">
+            &copy; 2023 MediAssist. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Simple CSS Animations (Added to <style> tag for brevity) --><style>
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-scale-in {
+            animation: fadeInScale 0.6s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        .animate-fade-in-up.delay-150 {
+            animation-delay: 0.15s;
+        }
+    </style>
+
+</body>
+</html>
